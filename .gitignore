@@ -1,0 +1,49 @@
+# Environment files with secrets
+.env
+.env.*
+!.env.example
+
+# Ruby/Rails
+*.gem
+.bundle
+Gemfile.lock
+vendor/bundle
+log/*.log
+tmp/
+
+# Database dumps and exports
+*.dump
+*.sql
+db/*.sqlite3
+db/*.sqlite3-*
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Test artifacts
+coverage/
+spec/reports/
+
+# Node (if any JS is added)
+node_modules/
+
+# Exported data (don't commit classified patents or embeddings)
+exports/
+*.csv.bak
+classified_*.json
+*_embeddings.json
+
+# Logs
+*.log
+
+# Local config overrides
+config/local_*.yml

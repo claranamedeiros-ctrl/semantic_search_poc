@@ -1,0 +1,132 @@
+#!/usr/bin/env bash
+# Setup script for Semantic Search POC
+
+set -e
+
+echo "============================================================"
+echo "SEMANTIC SEARCH POC - SETUP"
+echo "============================================================"
+echo ""
+
+# Get the directory where this script is located
+SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+POC_ROOT="$( cd "$SCRIPT_DIR/.." && pwd )"
+
+cd "$POC_ROOT"
+
+# Check prerequisites
+echo "Checking prerequisites..."
+echo ""
+
+# Check PostgreSQL
+if ! command -v psql &> /dev/null; then
+    echo "[X] PostgreSQL not found"
+    echo "    Please install PostgreSQL:"
+    echo "    brew install postgresql@16"
+    echo "    brew services start postgresql@16"
+    exit 1
+else
+    echo "[OK] PostgreSQL found: $(psql --version)"
+fi
+
+# Check for pgvector
+echo ""
+echo "Checking for pgvector extension..."
+if brew list pgvector &> /dev/null 2>&1; then
+    echo "[OK] pgvector installed via Homebrew"
+else
+    echo "[!] pgvector not found via Homebrew"
+    echo "    Installing pgvector..."
+    brew install pgvector
+    echo "[OK] pgvector installed"
+fi
+
+# Check Ruby
+if ! command -v ruby &> /dev/null; then
+    echo "[X] Ruby not found"
+    exit 1
+else
+    echo "[OK] Ruby found: $(ruby --version)"
+fi
+
+# Check for .env.poc
+echo ""
+if [ -f "$POC_ROOT/.env.poc" ]; then
+    echo "[OK] .env.poc file found"
+    source "$POC_ROOT/.env.poc"
+else
+    echo "[!] .env.poc file not found"
+    echo "    Creating from template..."
+    cp "$POC_ROOT/.env.poc.example" "$POC_ROOT/.env.poc" 2>/dev/null || true
+    echo "[!] Please edit .env.poc and add your OPENAI_API_KEY"
+fi
+
+# Check OpenAI API key
+if [ -z "$OPENAI_API_KEY" ] || [ "$OPENAI_API_KEY" = "your-openai-api-key-here" ]; then
+    echo ""
+    echo "[X] OPENAI_API_KEY not configured!"
+    echo "    Please edit .env.poc and set your OpenAI API key"
+    echo ""
+    echo "    Get your API key from: https://platform.openai.com/api-keys"
+    exit 1
+else
+    echo "[OK] OpenAI API key configured"
+fi
+
+# Install gems
+echo ""
+echo "Installing Ruby gems..."
+bundle install
+
+# Create database
+echo ""
+echo "Setting up database..."
+POSTGRES_USER=${POSTGRES_USER:-$(whoami)}
+
+# Check if database exists
+if psql -lqt | cut -d \| -f 1 | grep -qw semantic_search_poc; then
+    echo "[!] Database 'semantic_search_poc' already exists"
+    read -p "    Drop and recreate? (y/N) " -n 1 -r
+    echo
+    if [[ $REPLY =~ ^[Yy]$ ]]; then
+        dropdb semantic_search_poc
+        createdb semantic_search_poc
+        echo "[OK] Database recreated"
+    fi
+else
+    createdb semantic_search_poc
+    echo "[OK] Database created: semantic_search_poc"
+fi
+
+# Enable pgvector extension
+echo ""
+echo "Enabling pgvector extension..."
+psql semantic_search_poc -c "CREATE EXTENSION IF NOT EXISTS vector;" > /dev/null
+echo "[OK] pgvector extension enabled"
+
+# Run migrations
+echo ""
+echo "Running database migrations..."
+RAILS_ENV=poc bundle exec rails db:migrate
+echo "[OK] Migrations complete"
+
+# Import patents
+echo ""
+echo "Importing patent data..."
+RAILS_ENV=poc bundle exec rails runner db/import_patents.rb
+
+echo ""
+echo "============================================================"
+echo "SETUP COMPLETE!"
+echo "============================================================"
+echo ""
+echo "Next steps:"
+echo ""
+echo "1. Classify a patent to generate technical principles:"
+echo "   ./bin/poc runner db/classify_patent.rb US8117399B2"
+echo ""
+echo "2. Run a semantic search:"
+echo "   ./bin/poc runner db/semantic_search.rb \"processor cache coherency\""
+echo ""
+echo "See DOCUMENTATION.md for full instructions."
+echo "============================================================"

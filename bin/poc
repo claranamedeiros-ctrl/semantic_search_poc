@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Convenient wrapper to run any Rails command in POC environment
+
+# Get the directory where this script is located
+SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+POC_ROOT="$( cd "$SCRIPT_DIR/.." && pwd )"
+
+# Load .env.poc file if it exists
+if [ -f "$POC_ROOT/.env.poc" ]; then
+  export $(cat "$POC_ROOT/.env.poc" | grep -v '^#' | xargs)
+fi
+
+# Change to POC directory
+cd "$POC_ROOT"
+
+RAILS_ENV=poc bundle exec rails "$@"

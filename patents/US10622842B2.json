@@ -1,0 +1,608 @@
+{
+    "patent_id": "US10622842B2",
+    "title": "Wireless power receiver and control method thereof",
+    "abstract": "A wireless power receiver according to an embodiment wirelessly receives power from a wireless power transmitter. The wireless power receiver includes a printed circuit board having a reception space in a predetermined area, a receiving coil disposed in the reception space of the printed circuit board for receiving power from the wireless power transmitter, and a short-range communication antenna disposed on the printed circuit board while surrounding the receiving coil.",
+    "publication_date": "2020-04-14",
+    "priority_date": "2011-11-04",
+    "applicants": "LG",
+    "current_assignees": [
+      "NERA INNOVATIONS"
+    ],
+    "citations": [
+      {
+        "number": "1",
+        "external_id": "US5430618A"
+      },
+      {
+        "number": "2",
+        "external_id": "US7719399B2"
+      },
+      {
+        "number": "3",
+        "external_id": "US7948208B2"
+      },
+      {
+        "number": "4",
+        "external_id": "US7973635B2"
+      },
+      {
+        "number": "5",
+        "external_id": "US8456856B2"
+      },
+      {
+        "number": "6",
+        "external_id": "US8922160B2"
+      },
+      {
+        "number": "7",
+        "external_id": "US9240824B2"
+      },
+      {
+        "number": "8",
+        "external_id": "US9461364B2"
+      },
+      {
+        "number": "9",
+        "external_id": "US20040085247A1"
+      },
+      {
+        "number": "10",
+        "external_id": "US20040130915A1"
+      },
+      {
+        "number": "11",
+        "external_id": "US20070069961A1"
+      },
+      {
+        "number": "12",
+        "external_id": "US20070182367A1"
+      },
+      {
+        "number": "13",
+        "external_id": "US20080197960A1"
+      },
+      {
+        "number": "14",
+        "external_id": "US20080198560A1"
+      },
+      {
+        "number": "15",
+        "external_id": "US20080211455A1"
+      },
+      {
+        "number": "16",
+        "external_id": "US20090010316A1"
+      },
+      {
+        "number": "17",
+        "external_id": "US20090096413A1"
+      },
+      {
+        "number": "18",
+        "external_id": "US20090237194A1"
+      },
+      {
+        "number": "19",
+        "external_id": "US20090284082A1"
+      },
+      {
+        "number": "20",
+        "external_id": "US20090309550A1"
+      },
+      {
+        "number": "21",
+        "external_id": "US20100066304A1"
+      },
+      {
+        "number": "22",
+        "external_id": "US20100146308A1"
+      },
+      {
+        "number": "23",
+        "external_id": "US20100191306A1"
+      },
+      {
+        "number": "24",
+        "external_id": "US20110018358A1"
+      },
+      {
+        "number": "25",
+        "external_id": "US20110025265A1"
+      },
+      {
+        "number": "26",
+        "external_id": "US20110115303A1"
+      },
+      {
+        "number": "27",
+        "external_id": "US20110127953A1"
+      },
+      {
+        "number": "28",
+        "external_id": "US20110217927A1"
+      },
+      {
+        "number": "29",
+        "external_id": "US20110227420A1"
+      },
+      {
+        "number": "30",
+        "external_id": "US20110316475A1"
+      },
+      {
+        "number": "31",
+        "external_id": "US20120205989A1"
+      },
+      {
+        "number": "32",
+        "external_id": "US20120282857A1"
+      },
+      {
+        "number": "33",
+        "external_id": "US20130038278A1"
+      },
+      {
+        "number": "34",
+        "external_id": "US20130113422A1"
+      },
+      {
+        "number": "35",
+        "external_id": "US20130175876A1"
+      },
+      {
+        "number": "36",
+        "external_id": "US20150077053A1"
+      },
+      {
+        "number": "37",
+        "external_id": "CN1768462A"
+      },
+      {
+        "number": "38",
+        "external_id": "CN101286411A"
+      },
+      {
+        "number": "39",
+        "external_id": "CN2012-15827Y"
+      },
+      {
+        "number": "40",
+        "external_id": "CN101517666A"
+      },
+      {
+        "number": "41",
+        "external_id": "CN20-1663492"
+      },
+      {
+        "number": "42",
+        "external_id": "CN10-1964678A"
+      },
+      {
+        "number": "43",
+        "external_id": "CN10-1971453A"
+      },
+      {
+        "number": "44",
+        "external_id": "CN20-1749754"
+      },
+      {
+        "number": "45",
+        "external_id": "CN101983466A"
+      },
+      {
+        "number": "46",
+        "external_id": "CN10-2195366A"
+      },
+      {
+        "number": "47",
+        "external_id": "EP790667A1"
+      },
+      {
+        "number": "48",
+        "external_id": "EP2330683A1"
+      },
+      {
+        "number": "49",
+        "external_id": "EP2367262A2"
+      },
+      {
+        "number": "50",
+        "external_id": "JP06224043A"
+      },
+      {
+        "number": "51",
+        "external_id": "JP2006302567A"
+      },
+      {
+        "number": "52",
+        "external_id": "JP2006319223A"
+      },
+      {
+        "number": "53",
+        "external_id": "JP2009247124A"
+      },
+      {
+        "number": "54",
+        "external_id": "JP2010073976A"
+      },
+      {
+        "number": "55",
+        "external_id": "JP2011523336A"
+      },
+      {
+        "number": "56",
+        "external_id": "KR1020050105200A"
+      },
+      {
+        "number": "57",
+        "external_id": "KR1020080074640A"
+      },
+      {
+        "number": "58",
+        "external_id": "KR1020080095643A"
+      },
+      {
+        "number": "59",
+        "external_id": "KR1020100067748A"
+      },
+      {
+        "number": "60",
+        "external_id": "KR1020100112400A"
+      },
+      {
+        "number": "61",
+        "external_id": "KR1020110033836A"
+      },
+      {
+        "number": "62",
+        "external_id": "KR1020110056334A"
+      },
+      {
+        "number": "63",
+        "external_id": "KR1020110103395A"
+      },
+      {
+        "number": "64",
+        "external_id": "KR1020110120122A"
+      },
+      {
+        "number": "65",
+        "external_id": "KR1020130015244A"
+      },
+      {
+        "number": "66",
+        "external_id": "KR1020130016588A"
+      },
+      {
+        "number": "67",
+        "external_id": "KR1020130049608A"
+      },
+      {
+        "number": "68",
+        "external_id": "KR1020130049781A"
+      },
+      {
+        "number": "69",
+        "external_id": "KR1020130072181A"
+      },
+      {
+        "number": "70",
+        "external_id": "KR101298660B1"
+      },
+      {
+        "number": "71",
+        "external_id": "TW2009-38017A"
+      },
+      {
+        "number": "72",
+        "external_id": "TW2009-52303A"
+      },
+      {
+        "number": "73",
+        "external_id": "TW201132014A"
+      },
+      {
+        "number": "74",
+        "external_id": "WO20WO-20070015599A1"
+      },
+      {
+        "number": "75",
+        "external_id": "WO20WO-20100047850A1"
+      },
+      {
+        "number": "76",
+        "external_id": "WO20WO-20100114687A1"
+      }
+    ],
+    "forward_citations": [
+      {
+        "number": "1",
+        "external_id": "US11329511B2"
+      },
+      {
+        "number": "2",
+        "external_id": "US11342800B2"
+      },
+      {
+        "number": "3",
+        "external_id": "US11601017B2"
+      },
+      {
+        "number": "4",
+        "external_id": "US11710988B2"
+      },
+      {
+        "number": "5",
+        "external_id": "US11710989B2"
+      },
+      {
+        "number": "6",
+        "external_id": "US11715983B2"
+      },
+      {
+        "number": "7",
+        "external_id": "US11722015B2"
+      },
+      {
+        "number": "8",
+        "external_id": "US11722016B2"
+      },
+      {
+        "number": "9",
+        "external_id": "US11839279B2"
+      },
+      {
+        "number": "10",
+        "external_id": "US11867352B2"
+      },
+      {
+        "number": "11",
+        "external_id": "US12040643B2"
+      },
+      {
+        "number": "12",
+        "external_id": "US12081035B2"
+      },
+      {
+        "number": "13",
+        "external_id": "US20230067293A1"
+      },
+      {
+        "number": "14",
+        "external_id": "US12126193B2"
+      },
+      {
+        "number": "15",
+        "external_id": "US12126194B2"
+      },
+      {
+        "number": "16",
+        "external_id": "US12184322B2"
+      },
+      {
+        "number": "17",
+        "external_id": "US12294223B2"
+      },
+      {
+        "number": "18",
+        "external_id": "US12300837B2"
+      },
+      {
+        "number": "19",
+        "external_id": "US12301027B2"
+      },
+      {
+        "number": "20",
+        "external_id": "US12368322B2"
+      },
+      {
+        "number": "21",
+        "external_id": "US12465846B2"
+      }
+    ],
+    "forward_citations_total_count": 21,
+    "description": "CROSS REFERENCE TO RELATED APPLICATIONS\n      This application is a continuation of U.S. application Ser. No. 15/673,763, filed Aug. 10, 2017; which is a continuation of U.S. application Ser. No. 15/195,390, filed Jun. 28, 2016, now U.S. Pat. No. 10,069,346, issued on Sep. 4, 2018; which is a continuation of U.S. application Ser. No. 13/658,116, filed Oct. 23, 2012, now U.S. Pat. No. 9,461,364, issued on Oct. 4, 2016; which claims the benefit under 35 U.S.C. § 119 of Korean Patent Application No. 10-2011-0114721, filed Nov. 4, 2011, all of which are incorporated herein by reference in their entirety.\n    \n    \n      BACKGROUND\n      The embodiment relates to a wireless power receiver and a control method thereof.\n      A wireless power transmission or a wireless energy transfer refers to a technology of wirelessly transferring electric energy to desired devices. In the 1800's, an electric motor or a transformer employing the principle of electromagnetic induction has been extensively used and then a method for transmitting electrical energy by irradiating electromagnetic waves, such as radio waves or lasers, has been suggested. Actually, electrical toothbrushes or electrical razors, which are frequently used in daily life, are charged based on the principle of electromagnetic induction. Until now, the long-distance transmission using the magnetic induction, the resonance and the short-wavelength radio frequency has been used as the wireless energy transfer scheme.\n      Recently, among wireless power transmitting technologies, an energy transmitting scheme employing resonance has been widely used.\n      Since an electric signal generated between the wireless power transmitter and the wireless power receiver is wirelessly transferred through coils in a wireless power transmitting system using electromagnetic induction, a user may easily charge electronic appliances such as a portable device.\n      However, due to the thickness of each of a receiving coil, a short-range communication antenna and a printed circuit board constituting a receiving side, a size of an electronic appliance becomes larger and it is not easy to embed them in the electronic appliance. Specifically, the size of the electronic appliance is increased corresponding to the thickness of the receiving coil, the short-range communication antenna and the printed circuit board.\n      Further, when an overcurrent flows through the short-range communication module, it is difficult to effectively cope with the overcurrent.\n      Further, a magnetic field generated from the receiving coil exerts an influence on an inside of an electronic appliance, so that the electronic appliance malfunctions.\n      SUMMARY\n      The embodiment provides a wireless power receiver with a minimized thickness by suitably arranging a receiving coil, a short-range communication antenna and a printed circuit board.\n      The embodiment provides a wireless power receiver with a reduced thickness by allowing a short-range communication antenna to be included in a printed circuit board.\n      The embodiment provides a wireless power receiver which inhibits an electronic appliance from malfunctioning using a shielding unit.\n      The embodiment provides a wireless power receiver which breaks an overcurrent by using a protecting unit to protect a short-range communication module.\n      A wireless power receiver according to the embodiment wirelessly receives power from a wireless power transmitter. The wireless power receiver includes: a printed circuit board having a reception space in a predetermined area; a receiving coil disposed in the reception space of the printed circuit board for receiving power from the wireless power transmitter; and a short-range communication antenna disposed on the printed circuit board while surrounding the receiving coil.\n      A wireless power receiver according to the embodiment wirelessly receives power from a wireless power transmitter. The wireless power receiver includes: a short-range communication antenna for performing short-range communication; a receiving coil for wirelessly receiving power from the wireless power transmitter; and a switch for changing a conducting state of the short-range communication antenna according to a reception of the power, wherein the wireless power receiver opens or shorts the switch according to the reception of the power.\n      A method of controlling a wireless power receiver, which includes a short-range communication antenna for communicating with an outside, according to the embodiment includes determining whether power is received from a transmitting coil through electromagnetic induction; opening a switch which changes a conducting state of the short-range communication antenna when the power is received; identifying whether an amount of received power is equal to or greater than a threshold value; and shorting the switch when the amount of the received power is equal to or greater than the threshold value.\n      According to the embodiments, the thickness of the wireless power receiver can be minimized by suitably arranging the receiving coil, the short-range communication antenna and the printed circuit board.\n      According to the embodiments, the wireless power receiver can be inhibited from being broken by inhibiting an overcurrent from flowing in the wireless power receiver and malfunction of the wireless power receiver can be inhibited by shielding a magnetic field.\n    \n    \n      BRIEF DESCRIPTION OF THE DRAWINGS\n      \n        FIG. 1 is a view showing a wireless power transmission system according to the embodiment;\n      \n        FIG. 2 is an equivalent circuit diagram of a transmitting coil according to the embodiment;\n      \n        FIG. 3 is an equivalent circuit diagram of the wireless power transmission system according to the embodiment;\n      \n        FIG. 4 is a block diagram of a wireless power receiver according to the embodiment;\n      \n        FIG. 5 is a view showing an example of a configuration of the wireless power receiver according to the embodiment;\n      \n        FIG. 6 is an exploded perspective and sectional view illustrating the wireless power receiver according to the embodiment;\n      \n        FIG. 7 is a sectional view showing an arrangement of elements of the wireless power receiver according to the embodiment;\n      \n        FIG. 8 is a view illustrating a top surface and a bottom surface of the wireless power receiver according to the embodiment;\n      \n        FIG. 9 is a view illustrating one example of attaching a shielding unit onto the wireless power receiver according to the embodiment;\n      \n        FIG. 10 is a view illustrating one example of inserting the shielding unit into the wireless power receiver according to the embodiment; and\n      \n        FIG. 11 is a flowchart illustrating a control method of the wireless power receiver according to the embodiment.\n    \n    \n      DETAILED DESCRIPTION OF THE EMBODIMENTS\n      Hereinafter, exemplary embodiments of the disclosure will be described in detail so that those skilled in the art can easily comprehend the disclosure.\n      \n        FIG. 1 illustrates a wireless power transmission system according to an embodiment.\n      The power generated from a power source 100 is provided to a wireless power transmitter 200, such that the power is transferred by electromagnetic induction to a wireless power receiver 300.\n      In detail, the power source 100 is an AC power source for supplying AC power of a predetermined frequency.\n      The wireless power transmitter 200 includes a transmitting coil 210. The transmitting coil 210 is connected to the power source 100, such that an AC current flows through the transmitting coil 210. When the AC current flows through the transmitting coil 210, an AC current is induced to the receiving coil 310 physically apart from the transmitting coil 210 due to electromagnetic induction, so that the AC power is transferred to the wireless power receiver 300.\n      Power may be transferred by electromagnetic induction between two LC circuits which are impedance-matched with each other. The power transmission through electromagnetic induction may enable high efficiency power transmission.\n      The wireless power receiver 300 may include a receiving coil 310, a rectifier circuit 320 and a load 330. In the embodiment, the load 330 may be not included in the wireless power receiver 300, but may be provided separately. The power transmitted through the transmitting coil 210 is received at the receiving coil 310 by electromagnetic induction. The power transferred to the receiving coil 310 is transferred through the rectifier circuit 320 to the load 330.\n      \n        FIG. 2 is an equivalent circuit diagram of the transmitting coil 210 according to the embodiment.\n      As shown in FIG. 2, the transmitting coil 210 may include an inductor L1 and a capacitor C1, and form a circuit having a suitable inductance value and a suitable capacitance value. The capacitor C1 may be a variable capacitor. By controlling the variable capacitor, an impedance matching may be performed. Meanwhile, an equivalent circuit of the receiving coil 320 may be equal to that depicted in FIG. 2.\n      \n        FIG. 3 is an equivalent circuit diagram of the wireless power transmitting system according to the embodiment.\n      As shown in FIG. 3, the transmitting coil 210 may include an inductor L1 having a predetermined inductance value and a capacitor C1 having a predetermined capacitance value.\n      Further, as shown in FIG. 3, the receiving coil 310 may include an inductor L2 having a predetermined inductance value and a capacitor C2 having a predetermined capacitance value. The rectifier circuit 320 may include a diode D1 and a rectifying capacitor C3 such that the rectifier circuit 320 converts AC power into DC power and outputs the DC power.\n      Although the load 330 is denoted as a DC power source, the load 330 may be a battery or other devices requiring DC power.\n      Next, a wireless power receiver according to the embodiment will be described with reference to FIGS. 4 to 10.\n      \n        FIG. 4 is a block diagram of a wireless power receiver according to the embodiment, FIG. 5 is a view showing an example of a configuration of the wireless power receiver according to the embodiment, FIG. 6 is a exploded perspective and sectional view illustrating the wireless power receiver according to the embodiment, FIG. 7 is a sectional view showing an arrangement of elements of the wireless power receiver according to the embodiment, FIG. 8 is a view illustrating a top surface and a bottom surface of the wireless power receiver according to the embodiment, FIG. 9 is a view illustrating one example of attaching a shielding unit onto the wireless power receiver according to the embodiment, and FIG. 10 is a view illustrating one example of inserting the shielding unit into the wireless power receiver according to the embodiment.\n      First, referring to FIG. 4, the wireless power receiver 300 may include a receiving coil 310, a short-range communication antenna 340, a switch 350, a protecting unit 360, a short-range communication module 370, a shielding unit 380, and a controller 390.\n      The wireless power receiver 300 according to the embodiment may be installed in a terminal or an electronic appliance requiring power, such as a portable terminal, a laptop computer, and a mouse.\n      The receiving coil 310 receives power from the transmitting coil 210 of the wireless power transmitter 200 through electromagnetic induction. That is, if a magnetic field is generated as an AC current flows through the transmitting coil 210, a current is induced to the receiving coil 310 by the generated magnetic field so that an AC current flows therethrough.\n      In the embodiment, the receiving coil 310 may be disposed in a reception space of a printed circuit board 301.\n      The receiving coil 310 may be provided by winding a conducting wire server times. In the embodiment, the receiving coil 310 may have a spiral shape, but the embodiment is not limited thereto.\n      The short-range communication antenna 340 may communicate with a reader capable of performing a short-range communication. The short-range communication antenna 340 may perform a function of an antenna which transmits and receives information to and from the reader. In the embodiment, the short-range communication antenna 340 may be disposed at an outside of the receiving coil 310. In the embodiment, the receiving coil 310 may be disposed in the reception space inside the printed circuit board 301, and the short-range communication antenna 340 may be disposed to surround the receiving coil 310 on the printed circuit board 301.\n      The above configuration will be described in more detail with reference to FIG. 6.\n      Referring to the exploded perspective view of the wireless power receiver 300 shown in FIG. 6(a), the wireless power receiver 300 may include a case 302, the printed circuit board 301, the receiving coil 310, the short-range communication antenna 340 and the shielding unit 380. Here, the case 302 refers to a case of a portable terminal, but the embodiment is not limited thereto. The shielding unit 380 will be described later.\n      Referring to FIG. 6(a), it may be identified that the receiving coil 310 is disposed in the reception space A of the printed circuit board 301 and the short-range communication antenna 340 is disposed on the printed circuit board 301. That is, the receiving coil 310 may be disposed in the reception space A provided inside the printed circuit board 301, and the short-range communication antenna 340 may be disposed at an upper side of the printed circuit board 301 while surrounding the reception space A.\n      \n        FIG. 6 (b) is a sectional view showing the arrangement of the elements of the wireless power receiver 300 illustrated in FIG. 6(a).\n      In the embodiment, the printed circuit board 301, the receiving coil 310 and the short-range communication antenna 340 may be inserted into the case 302 through the injection molding. Further, as described above, the short-range communication antenna 340 may be disposed at an outer periphery on the printed circuit board 301 while surrounding the receiving coil 310 placed in the reception space A.\n      Hereinafter, the arrangement among the receiving coil 310, the short-range communication antenna 340 and the printed circuit board 301 will be described in more detail with reference to FIGS. 7 and 8.\n      First, referring to FIG. 7, the printed circuit board 301 has the reception space A in a predetermined area thereof. In the embodiment, the predetermined area may include the central portion of the printed circuit board 301. In the embodiment, the central portion of the printed circuit board 301 may have the reception space having a polygonal shape, such as a rectangular shape and a circular shape.\n      The receiving coil 310 is disposed in the reception space A of the printed circuit board 301, and receives power from the transmission induction coil 210 through electromagnetic induction. In the embodiment, the receiving coil 310 and the printed circuit board 301 may be manufactured such that the thickness of the receiving coil 310 may be equal to that of the printed circuit board 301 or the thickness of the receiving coil 310 may be less than that of the printed circuit board 301. In this case, the increase of the thickness of the wireless power receiver 300 due to the thicknesses of the receiving coil 310 and the short-range communication antenna 340 is inhibited, so that the wireless power receiver 300 can be easily embedded in the case of the portable terminal.\n      In the embodiment, the receiving coil 310 may be manufactured to have a shape in match with a shape of the reception space A of the printed circuit board 310. For example, when the shape of the reception space A of the printed circuit board 310 is rectangular, the receiving coil 310 or the conducting wire may be wound in a rectangular shape. When the shape of the reception space A of the printed circuit board 310 is circular, the receiving coil 310 or the conducting wire may be wound in a circular shape. Thus, the receiving coil 310 or the conducting wire may have various shapes.\n      The short-range communication antenna 340 may be included in the printed circuit board 301 and may be configured to surround the receiving coil 310. In the embodiment, the short-range communication antenna 340 may be manufactured such that the short-range communication antenna 340 may be embedded in the printed circuit board 301, and may be configured to surround the outer periphery of the receiving coil 310 having various shapes such as a rectangular shape or a circular shape. In this case, the increase of the thickness of the wireless power receiver 300 due to the thickness of the printed circuit board 301 and the short-range communication antenna 340 can be inhibited so that the wireless power receiver 300 can be easily installed in the case of the portable terminal.\n      The wireless power receiver 300 may further include a shielding unit 380 for shielding a magnetic field generated by the receiving coil 310. In the embodiment, the shielding unit 380 may be disposed to cover an area occupied by the receiving coil 310. In the embodiment, the shielding unit 380 may be disposed on the receiving coil 310 and the short-range communication antenna 340 such that the shielding unit 380 may include the area occupied by the receiving coil 310 and the short-range communication antenna 340.\n      In the embodiment, the shielding unit 380 may have a reception space in a predetermined area thereof. A wireless charging circuit 375, which is place on the top surface of the printed circuit board 301, may be disposed in the reception space of the shielding unit 380. The wireless charging circuit 375 may include a rectifier circuit for converting AC power into DC power, a capacitor for removing a noise signal, and a main IC chip for performing the operation for the wireless power reception.\n      In the embodiment, the shielding unit 380 and the wireless charging circuit 375 may be manufactured such that the thickness of the shielding unit 380 may be equal to that of the wireless charging circuit 375 or the thickness of the shielding unit 380 may be less than that of the wireless charging circuit 375. In this case, the increase of the thickness of the wireless power receiver 300 due to the thicknesses of the shielding unit 380 and the wireless charging circuit 375 can be inhibited, so that the wireless power receiver 300 can be easily installed in the case of the portable terminal.\n      \n        FIG. 8(a) is a view showing a bottom surface of the wireless power receiver according to the embodiment and FIG. 8(b) is a view showing a top surface of the wireless power receiver according to the embodiment.\n      \n        FIG. 8(a) illustrates the arrangement of the printed circuit board 310, the receiving coil 310 and the short-range communication antenna 340 according to the embodiment. The printed circuit board 301 has a reception space A in the central area, and the receiving coil 310 having a rectangular shape is disposed in the reception space A. The short-range communication antenna 340 is embedded in the printed circuit board 301. In this case, the increase of the thickness of the wireless power receiver 300 due to the thickness of the printed circuit board 301 and the short-range communication antenna 340 can be inhibited, so that the wireless power receiver 300 can be easily installed in the case of the portable terminal.\n      Further, the receiving coil 310 and the printed circuit board 301 may be manufactured such that the thickness of the receiving coil 310 may be equal to that of the printed circuit board 301 or the thickness of the receiving coil 310 may be less than that of the printed circuit board 301. In this case, the increase of the thickness of the wireless power receiver 300 due to the thickness of the receiving coil 310 and the printed circuit board 301 can be inhibited, so that the wireless power receiver 300 can be easily installed in the case of the portable terminal.\n      \n        FIG. 8 (b) illustrates the arrangement of the wireless charging circuit 375 and the shielding unit 380 according to the embodiment. The shielding unit 380 may have a reception space in a predetermined area thereof, and the wireless charging circuit 375 may be disposed in the reception space of the shielding unit 380.\n      In the embodiment, the shielding unit 380 and the wireless charging circuit 375 may be manufactured such that the thickness of the wireless charging circuit 375 may be equal to that of the wireless charging circuit 375 or the thickness of the shielding unit 380 may be less than that of the wireless charging circuit 375. In this case, the increase of the thickness of the wireless power receiver 300 due to the thickness of the shielding unit 380 and the wireless charging circuit 375 can be inhibited, so that the wireless power receiver 300 can be easily installed in the case of the portable terminal.\n      Referring again to FIG. 4, although various technologies can be applied to a short-range communication protocol used in the wireless communication antenna 340 and a short-range are communication module 370 which will be described below, NFC (Near Field Communication) may be preferably used for the wireless communication antenna 340 and the short-range communication module 370. The NFC is a technology for performing wireless communication in a short-range through the bandwidth of 13.56 MHz.\n      The switch 350 is connected to the short-range communication antenna 340 and receives an open or short signal from the controller 390 to be described below such that the switch 350 may change a conducting state of the short-range communication antenna.\n      If it is determined that the power is received from the transmitting coil 320, the switch 350 may receive the open signal from the controller 390 such that the switch 350 may break the current from flowing through the short-range communication antenna 340.\n      If the wireless power receiver 300 is charged with an amount of power equal to or higher than a threshold value, the switch 350 may receive the short signal from the controller 390 such that the switch 350 may conduct the current through the short-range communication antenna 340, so the switch 350 may allow the short-range communication antenna 340 to be operated.\n      The protecting unit 360 is operated when a current equal to or higher than a threshold current value flows through the protecting unit 360, such that the protecting unit 360 may break the current equal to or higher than the threshold current value from being transferred to the short-range communication module 370.\n      In the embodiment, as shown in FIG. 5, the protecting unit 360 may include at least one zener diode. The zener diode may allow only a current having a value equal to or less than a threshold current value to flow through a circuit. The threshold current value may be variably set and may be a limit value at which the short-range communication module 370 may be normally operated.\n      When a current transferred to the short-range communication antenna 340 has the threshold current value or above, the protecting unit 360 changes the flowing direction or the flow of the current to inhibit an overcurrent from flowing through the short-range communication module 370.\n      Referring to FIG. 5, if the current flowing through the short-range communication antenna 340 has the threshold current value or above, the protecting unit 350 is operated. Referring to FIG. 5, when the current flowing in the A-direction has the threshold current value or above, the current having the threshold current value or above flows into the zener diode placed at an upper side of the protecting unit 350.\n      In a case that the current flowing in the B-direction has the threshold current value or above, the same procedure is performed.\n      An overcurrent having the threshold current value or above flows through the zener diode and is discharged as thermal energy. That is, the protecting unit 360 may inhibit the overcurrent from flowing through the short-range communication module 370, so that damage of the communication module 370 may be inhibited.\n      Referring again to FIG. 4, the short-range communication module 370 may receive a current through the short-range communication antenna 340. Although various types of communication technologies can be applied to the short-range communication module 370, the NFC (Near Field Communication) protocol may be preferably used.\n      The shielding unit 380 may change a direction of the magnetic field generated from the receiving coil 310. The shielding unit 380 may absorb the magnetic field generated from the receiving coil 310 and may discharge the absorbed magnetic field as thermal energy.\n      That is, as the shielding unit 380 may change the direction of the magnetic field generated from the coil 310 or absorb and discharge the magnetic field as thermal energy, it is possible to inhibit the magnetic field from exerting bad influence upon any other elements inside an electronic appliance to which the wireless power receiver 300 is installed. That is, the shielding unit 380 can inhibit the malfunction caused by the magnetic field applied to other elements.\n      The shielding unit 380 may include ferrite, but the embodiment is not limited thereto.\n      The shielding unit 380 may be disposed at one side of the wireless power receiver 300.\n      Hereinafter, the arrangement of the shielding unit 380 on the wireless power receiver 300 will be described with reference to FIGS. 9 and 10.\n      First, referring to FIG. 9, after the short-range communication antenna 340 has been disposed on in the printed circuit board 301, the shielding unit 380 may be attached to one side of the printed circuit board 301 with an adhesive. The printed circuit board 301 comprises a plurality of layers wherein each layer of the plurality of layers is spaced apart from adjacent layers. The shielding unit 380 is disposed under the short-range communication antenna 340 or the receiving coil 310 (not shown in the FIG. 9). Referring still to FIG. 9, in a first region 411, at least one of the layers can overlap 405 the wireless power receiving coil in a vertical direction 400 perpendicular to an upper surface 385 of the shielding unit 380; and in a second region 412,413, at least one of the layers does not overlap the wireless power receiving coil in the vertical direction 400. Also, a first gap d1 or a first distance d1, measured in the vertical direction 400, between layers in the first region 411 can be greater than a second gap d2 or a second distance d2, measured in the vertical direction, between layers in the second region 412,413.\n      Referring to FIG. 10, the printed circuit board 301 comprises a plurality of layers wherein each layer of the plurality of layers is spaced apart from adjacent layers, the short-range communication antenna 340 or the receiving coil 310 (not shown in the FIG. 10) is disposed in the printed circuit board 301. Moreover, the shielding unit 380 is disposed in the printed circuit board 301. The shielding unit 380 is disposed under the receiving coil 310 or the short-range communication antenna 340. The receiving coil 310 (not shown in the FIG. 10), the short-range communication antenna 340, and the shielding unit 380 are disposed between the plurality of layers of the printed circuit board 301. While the procedure of disposing the short-range communication antenna 340 or receiving coil (310)(not shown in the FIG. 10) in the printed circuit board 301 is being performed, the shielding unit 380 may be inserted into the printed circuit board 301. That is, unlike FIG. 9, since the shielding unit 380 is disposed in the printed circuit board 301, the procedure of disposing the shielding unit 380 may be included in the procedure of disposing the short-range communication antenna 340 without performing the procedure of disposing the shielding unit 380 at one side of the printed circuit board 301. That is, as described above, according to the embodiment shown in FIG. 8, when the shielding unit 380 is inserted into the printed circuit board 301, the entire thickness of the wireless power receiver 300 may be reduced corresponding to the thickness of the adhesive 303. Thus, a separate procedure of attaching the shielding unit 380 is not necessary, so the manufacturing process may be simplified. Referring still to FIG. 10, in a first region 411, at least one of the layers can overlap 405 the wireless power receiving coil in a vertical direction 400 perpendicular to an upper surface 385 of the shielding unit 380: and in a second region 412,413, at least one of the layers does not overlap the wireless power receiving coil in the vertical direction 400. Also, a first gap d1 or a first distance d1, measured in the vertical direction 400, between layers in the first region 411 can be greater than a second gap d2 or a second distance d2, measured in the vertical direction, between layers in the second region 412,413.\n      Referring again to FIG. 4, the controller 390 may control an entire operation of the wireless power receiver 300.\n      The controller 390 may change an operating mode of the wireless power receiver 300 into a charging mode or a communication mode according to a reception of the power. In the embodiment, the charging mode may be that the wireless power receiver 300 does not communicate with an outside through the short-range communication module 370, but receives power from the transmitting coil 210. The communication mode may be that the wireless power receiver 300 does not receive power from the transmitting coil 210, but communicate with an outside through the short-range communication module 370.\n      The controller 390 may change the conducting state of the short-range communication antenna 340 by opening or shorting the switch 350. If a current is induced to the receiving coil 310 in the state that the switch 350 is shorted, the controller 390 may open the switch 350 to change the operating mode of the wireless power receiver 300 into the charging mode. That is, if the controller 390 receives power from the transmitting coil 210, the controller 390 opens the switch 350 to inhibit the current from flowing through the short-range communication antenna 340. In the state that the switch 350 is opened, if a current is not induced to the receiving coil 310, the controller 390 may short the switch 350 to change the operating mode of the wireless power receiver 300 into the communication mode. That is, if the controller does not receive power from the transmitting coil 210, the controller 390 may short the switch 350 to allow a current to conduct the short-range communication antenna 340.\n      The controller 390 may sense the current flowing through the receiving coil 310 for changing the conductive state of the short-range communication antenna 340. In another embodiment, the wireless power receiver 300 may further include a separate current sensing unit (not shown) which can sense the current induced to the receiving coil 310 to sense the current flowing through the receiving coil 310.\n      The controller 390 may open or short the switch 350 according to an amount of power received at the wireless power receiver 300. This will be described below with reference to FIG. 11.\n      \n        FIG. 11 is a flowchart illustrating a control method of the wireless power receiver according to the embodiment.\n      Hereinafter, the control method of the wireless power receiver according to the embodiment will be described with reference to FIGS. 1 to 10.\n      In step S101, the controller 390 may determine whether the receiving coil 310 receives power from the transmitting coil 210 through electromagnetic induction. In the embodiment, the wireless power receiver 300 may further include a detecting unit (not shown) to determine whether power is received. A detecting coil may be used as the detecting unit.\n      In step S103, if it is determined that the receiving coil 310 receives power from the transmitting coil 210 through electromagnetic induction, the switch 350, which changes the conductive state of the short-range communication antenna 340, may be opened. That is, the controller 390 may transmit an open signal to the switch 350 to inhibit the current from flowing through the short-range communication antenna 340. In the embodiment, when it is determined that the receiving coil 310 receives power from the transmitting coil 210 through electromagnetic induction, the wireless power receiver 300 may be in the charging mode. When the wireless power receiver 200 is operated in the charging mode to receive power from the transmitting coil 310, the current flowing through the short-range communication antenna must be shut off because the magnetic field generated during the charging mode may interfere with the communication between the short-range communication module 370 and the outside.\n      Then, in step S105, the controller 390 may determine whether the amount of power received at the wireless power receiver 300 is more than the threshold value. In the embodiment, although the threshold value corresponds to the state that the wireless power receiver 300 is charged at 100%, the threshold value is not limited thereto and may be variously set by a user.\n      Then, in step S107, when the amount of power has the threshold value or above, the controller 390 allows the switch to be shorted. In this case, the wireless power receiver 300 terminates the charging mode and operates in the communication mode.\n      Then, in step S109, the controller 390 determines whether the current flowing through the short-range communication antenna 340 is equal to or greater than the threshold current value. In step S111, when the current flowing through the short-range communication antenna 340 is equal to or greater than the threshold current value, the current flowing direction may be changed. In the embodiment, the threshold current value may mean a limit value allowing the short-range communication to be operated normally. In the embodiment, the threshold current value may be variously set by a user. In the embodiment, the change of the current flowing direction may be performed through the protecting unit 360. In the embodiment, the protecting unit 360 may be a zener diode. If the current having the threshold current value or above flows, the zener diode performs the function of discharging the current as thermal energy. In this case, the zener diode may inhibit an overcurrent from flowing through the short-range communication module 370, such that damage of the short-range communication module 370 may be inhibited.\n      Although embodiments have been described with reference to a number of illustrative embodiments thereof, it should be understood that numerous other modifications and embodiments can be devised by those skilled in the art that will fall within the spirit and scope of the principles of this disclosure. More particularly, various variations and modifications are possible in the component parts and/or arrangements of the subject combination arrangement within the scope of the disclosure, the drawings and the appended claims. In addition to variations and modifications in the component parts and/or arrangements, alternative uses will also be apparent to those skilled in the art.",
+    "subject_to_ipr": true,
+    "subject_to_opposition": false,
+    "family": "253036960",
+    "country_designations": [],
+    "country_designations_lapsed": [],
+    "claims": [
+      {
+        "number": "1",
+        "text": "1. A wireless power receiver, comprising:\na shielding unit;a first layer on the shielding unit;a wireless power receiving coil on the first layer;a second layer on the wireless power receiving coil;a first region in which at least one of the first layer and the second layer overlaps the wireless power receiving coil in a vertical direction perpendicular to an upper surface of the shielding unit; anda second region in which at least one of the first layer and the second layer does not overlap the wireless power receiving coil in the vertical direction,wherein a first distance, measured in the vertical direction, between the first layer and the second layer in the first region is greater than a second distance, measured in the vertical direction, between the first layer and the second layer in the second region.",
+        "word_count": 141,
+        "independent": true,
+        "classification": "Other",
+        "preamble": "1. A wireless power receiver, comprising"
+      },
+      {
+        "number": "2",
+        "text": "2. The wireless power receiver of claim 1 , wherein the second distance is smaller than a thickness, measured in the vertical direction, of the wireless power receiving coil.",
+        "word_count": 28,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "2. The wireless power receiver of claim 1 , wherein the second distance is smaller than a thickness, measured in the vertical direction, of the wireless power receiving coil."
+      },
+      {
+        "number": "3",
+        "text": "3. The wireless power receiver of claim 1 , wherein a thickness, measured in the vertical direction, of the first layer in the first region is smaller than a thickness, measured in the vertical direction, of the first layer in the second region.",
+        "word_count": 42,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "3. The wireless power receiver of claim 1 , wherein a thickness, measured in the vertical direction, of the first layer in the first region is smaller than a thickness, measured in the vertical direction, of the first layer in the second region."
+      },
+      {
+        "number": "4",
+        "text": "4. The wireless power receiver of claim 3 , wherein a thickness, measured in the vertical direction, of the second layer in the first region is smaller than a thickness, measured in the vertical direction, of the second layer in the second region.",
+        "word_count": 42,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "4. The wireless power receiver of claim 3 , wherein a thickness, measured in the vertical direction, of the second layer in the first region is smaller than a thickness, measured in the vertical direction, of the second layer in the second region."
+      },
+      {
+        "number": "5",
+        "text": "5. The wireless power receiver of claim 1 , wherein a portion of the first layer is disposed on a side surface of the wireless power receiving coil.",
+        "word_count": 27,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "5. The wireless power receiver of claim 1 , wherein a portion of the first layer is disposed on a side surface of the wireless power receiving coil."
+      },
+      {
+        "number": "6",
+        "text": "6. The wireless power receiver of claim 5 , wherein a portion of the second layer is disposed on the side surface of the wireless power receiving coil.",
+        "word_count": 27,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "6. The wireless power receiver of claim 5 , wherein a portion of the second layer is disposed on the side surface of the wireless power receiving coil."
+      },
+      {
+        "number": "7",
+        "text": "7. The wireless power receiver of claim 1 , comprising: a short range communication antenna on the first layer.",
+        "word_count": 18,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "7. The wireless power receiver of claim 1 , comprising"
+      },
+      {
+        "number": "8",
+        "text": "8. The wireless power receiver of claim 7 , comprising:\na third region in which at least one of the first layer and the second layer overlaps the short range communication antenna in the vertical direction; anda fourth region in which at least one of the first layer and the second layer does not overlap the short range communication antenna in the vertical direction,wherein a third distance, measured in the vertical direction, between the first layer and the second layer in the third region is greater than a fourth distance, measured in the vertical direction, between the first layer and the second layer in the fourth region.",
+        "word_count": 107,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "8. The wireless power receiver of claim 7 , comprising"
+      },
+      {
+        "number": "9",
+        "text": "9. The wireless power receiver of claim 8 , wherein the fourth distance is smaller than a thickness, measured in the vertical direction, of the short range communication antenna.",
+        "word_count": 28,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "9. The wireless power receiver of claim 8 , wherein the fourth distance is smaller than a thickness, measured in the vertical direction, of the short range communication antenna."
+      },
+      {
+        "number": "10",
+        "text": "10. The wireless power receiver of claim 9 , wherein a thickness, measured in the vertical direction, of the first layer in the third region is smaller than a thickness, measured in the vertical direction, of the first layer in the fourth region.",
+        "word_count": 42,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "10. The wireless power receiver of claim 9 , wherein a thickness, measured in the vertical direction, of the first layer in the third region is smaller than a thickness, measured in the vertical direction, of the first layer in the fourth region."
+      },
+      {
+        "number": "11",
+        "text": "11. The wireless power receiver of claim 8 , wherein a thickness, measured in the vertical direction, of the second layer in the third region is smaller than a thickness, measured in the vertical direction, of the second layer in the fourth region.",
+        "word_count": 42,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "11. The wireless power receiver of claim 8 , wherein a thickness, measured in the vertical direction, of the second layer in the third region is smaller than a thickness, measured in the vertical direction, of the second layer in the fourth region."
+      },
+      {
+        "number": "12",
+        "text": "12. The wireless power receiver of claim 11 , wherein a portion of the first layer is disposed on a side surface of the short range communication antenna.",
+        "word_count": 27,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "12. The wireless power receiver of claim 11 , wherein a portion of the first layer is disposed on a side surface of the short range communication antenna."
+      },
+      {
+        "number": "13",
+        "text": "13. The wireless power receiver of claim 8 , wherein a portion of the second layer is disposed on the side surface of the short range communication antenna.",
+        "word_count": 27,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "13. The wireless power receiver of claim 8 , wherein a portion of the second layer is disposed on the side surface of the short range communication antenna."
+      },
+      {
+        "number": "14",
+        "text": "14. The wireless power receiver of claim 1 , comprising: an adhesive between the shielding unit and the first layer.",
+        "word_count": 19,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "14. The wireless power receiver of claim 1 , comprising"
+      },
+      {
+        "number": "15",
+        "text": "15. The wireless power receiver of claim 1 , wherein the shielding unit has a reception space in a predetermined area.",
+        "word_count": 20,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "15. The wireless power receiver of claim 1 , wherein the shielding unit has a reception space in a predetermined area."
+      },
+      {
+        "number": "16",
+        "text": "16. The wireless power receiver of claim 1 , wherein the second region is positioned at an outer side of the wireless power receiving coil.",
+        "word_count": 24,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "16. The wireless power receiver of claim 1 , wherein the second region is positioned at an outer side of the wireless power receiving coil."
+      },
+      {
+        "number": "17",
+        "text": "17. A wireless power receiver, comprising:\na shielding unit;a first layer on the shielding unit;a first wireless power receiving coil on the first layer;a second layer on the first wireless power receiving coil;a second wireless power receiving coil on the second layer;a third layer on the second wireless power receiving coil;a first region in which the second layer overlaps the first wireless power receiving coil and the second wireless power receiving coil in a vertical direction perpendicular to an upper surface of the shielding unit; anda second region in which the second layer does not vertically overlap the first wireless power receiving coil or the second wireless power receiving coil in the vertical direction;wherein at least one of the following two conditions is met:i) a first distance, measured in the vertical direction, between the first layer and the second layer in the first region is greater than a second distance, measured in the vertical direction, between the first layer and the second layer in the second region; andii) a third distance, measured in the vertical direction, between the second layer and the third layer in the first region is greater than a fourth distance, measured in the vertical direction, between the second layer and the third layer in the second region.",
+        "word_count": 219,
+        "independent": true,
+        "classification": "Other",
+        "preamble": "17. A wireless power receiver, comprising"
+      },
+      {
+        "number": "18",
+        "text": "18. The wireless power receiver of claim 17 , wherein the second region is positioned at an outer side of the first wireless power receiving coil, at an outer side of the second wireless power receiving coil, or both.",
+        "word_count": 38,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "18. The wireless power receiver of claim 17 , wherein the second region is positioned at an outer side of the first wireless power receiving coil, at an outer side of the second wireless power receiving coil, or both."
+      },
+      {
+        "number": "19",
+        "text": "19. A wireless power receiver, comprising:\na shielding unit;a first layer on the shielding unit;a wireless power receiving coil on the first layer;a second layer on the wireless power receiving coil;a first region in which at least one of the first layer and the second layer overlaps the wireless power receiving coil in a vertical direction perpendicular to an upper surface of the shielding unit; anda second region in which at least one of the first layer and the second layer does not overlap the wireless power receiving coil in the vertical direction,wherein a first gap between the first layer and the second layer in the first region is larger than a second gap between the first layer and the second layer in the second region.",
+        "word_count": 131,
+        "independent": true,
+        "classification": "Other",
+        "preamble": "19. A wireless power receiver, comprising"
+      },
+      {
+        "number": "20",
+        "text": "20. The wireless power receiver of claim 19 , wherein the second gap is smaller than a thickness, measured in the vertical direction, of the wireless power receiving coil.",
+        "word_count": 28,
+        "independent": false,
+        "classification": "Other",
+        "preamble": "20. The wireless power receiver of claim 19 , wherein the second gap is smaller than a thickness, measured in the vertical direction, of the wireless power receiving coil."
+      }
+    ],
+    "independent_claims": [
+      {
+        "number": "1",
+        "text": "1. A wireless power receiver, comprising:\na shielding unit;a first layer on the shielding unit;a wireless power receiving coil on the first layer;a second layer on the wireless power receiving coil;a first region in which at least one of the first layer and the second layer overlaps the wireless power receiving coil in a vertical direction perpendicular to an upper surface of the shielding unit; anda second region in which at least one of the first layer and the second layer does not overlap the wireless power receiving coil in the vertical direction,wherein a first distance, measured in the vertical direction, between the first layer and the second layer in the first region is greater than a second distance, measured in the vertical direction, between the first layer and the second layer in the second region.",
+        "word_count": 141,
+        "independent": true,
+        "classification": "Other",
+        "preamble": "1. A wireless power receiver, comprising"
+      },
+      {
+        "number": "17",
+        "text": "17. A wireless power receiver, comprising:\na shielding unit;a first layer on the shielding unit;a first wireless power receiving coil on the first layer;a second layer on the first wireless power receiving coil;a second wireless power receiving coil on the second layer;a third layer on the second wireless power receiving coil;a first region in which the second layer overlaps the first wireless power receiving coil and the second wireless power receiving coil in a vertical direction perpendicular to an upper surface of the shielding unit; anda second region in which the second layer does not vertically overlap the first wireless power receiving coil or the second wireless power receiving coil in the vertical direction;wherein at least one of the following two conditions is met:i) a first distance, measured in the vertical direction, between the first layer and the second layer in the first region is greater than a second distance, measured in the vertical direction, between the first layer and the second layer in the second region; andii) a third distance, measured in the vertical direction, between the second layer and the third layer in the first region is greater than a fourth distance, measured in the vertical direction, between the second layer and the third layer in the second region.",
+        "word_count": 219,
+        "independent": true,
+        "classification": "Other",
+        "preamble": "17. A wireless power receiver, comprising"
+      },
+      {
+        "number": "19",
+        "text": "19. A wireless power receiver, comprising:\na shielding unit;a first layer on the shielding unit;a wireless power receiving coil on the first layer;a second layer on the wireless power receiving coil;a first region in which at least one of the first layer and the second layer overlaps the wireless power receiving coil in a vertical direction perpendicular to an upper surface of the shielding unit; anda second region in which at least one of the first layer and the second layer does not overlap the wireless power receiving coil in the vertical direction,wherein a first gap between the first layer and the second layer in the first region is larger than a second gap between the first layer and the second layer in the second region.",
+        "word_count": 131,
+        "independent": true,
+        "classification": "Other",
+        "preamble": "19. A wireless power receiver, comprising"
+      }
+    ],
+    "independent_claims_count": 3,
+    "independent_claims_average_word_count": 163,
+    "independent_claims_max_word_count": 219,
+    "independent_claims_min_word_count": 131,
+    "filling_date": "2018-11-06",
+    "expiration_date": "2038-11-06",
+    "status": "active",
+    "country_code": "US",
+    "de_status": "not_applicable"
+  }
+    

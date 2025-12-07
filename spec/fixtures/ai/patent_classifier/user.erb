@@ -1,0 +1,44 @@
+<patent_classification_task>
+Classify the following patent by directly selecting the most appropriate subcategory based on deep technical analysis.
+
+<patent_content>
+Patent ID: <%= context[:patent_id] %>
+Title: <%= context[:title] %>
+Independent Claims: <%= context[:independent_claims] %>
+<% if context[:description].present? %>
+  Description: <%= context[:description] %>
+<% end %>
+</patent_content>
+
+<workflow_steps>
+1. DEEP TECHNICAL ANALYSIS
+   - Identify the PRIMARY physical device/system being innovated
+   - Understand the core technical principles and mechanisms
+   - Focus on what the patent creates/improves, not what it uses
+2. DIRECT SUBCATEGORY SELECTION
+   - Based on your technical understanding, select the most specific subcategory
+   - The subcategory should represent the primary innovation, not supporting technologies
+   - If no subcategory clearly fits after careful analysis, use subcategory="Other"
+3. FIELD OF INVENTION
+   - Extract exactly 1-7 words from the first independent claim
+   - Capture the specific technical mechanism
+4. CATEGORY DETERMINATION AND VALIDATION (validate_and_complete)
+   - Determine which category contains your selected subcategory
+   - Call validate_and_complete with both category and subcategory
+   - If validation fails, use the suggested alternative category
+   - When validation returns {"classification_complete": true}, immediately output final JSON
+</workflow_steps>
+
+<summary_requirements>
+Write 2 concise sentences (200-500 chars) explaining:
+- What the device is and its primary function
+- The key technical advantage or innovation
+</summary_requirements>
+
+<valid_taxonomy>
+<% context[:taxonomy].each do |category| %>
+  <%= category[:parent_category] %> -> <%= category[:subcategories] %>
+<% end %>
+</valid_taxonomy>
+
+</patent_classification_task>
