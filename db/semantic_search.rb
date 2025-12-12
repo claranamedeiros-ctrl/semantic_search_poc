@@ -155,6 +155,17 @@ begin
     puts ""
     puts "JSON Output:"
     puts output.to_json
+
+    # Save output to file
+    require 'fileutils'
+    folder = File.expand_path('../tmp/semantic_search_results', __dir__)
+    FileUtils.mkdir_p(folder)
+    timestamp = Time.now.strftime('%Y%m%d_%H%M%S')
+    safe_query = query.gsub(/[^a-zA-Z0-9_-]/, '_')[0..40]
+    filename = "search_#{safe_query}_#{timestamp}.json"
+    filepath = File.join(folder, filename)
+    File.write(filepath, output.to_json)
+    puts "\nSaved JSON output to: #{filepath}"
   end
 
 rescue StandardError => e
