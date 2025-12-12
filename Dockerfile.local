@@ -1,0 +1,27 @@
+FROM ruby:3.4.5
+
+# Install dependencies
+RUN apt-get update -qq && \
+    apt-get install -y build-essential libpq-dev nodejs
+
+# Set working directory
+WORKDIR /app
+
+# Copy Gemfile for caching
+COPY Gemfile ./
+
+# Install gems
+RUN bundle install
+
+# Copy the rest of the application
+COPY . .
+
+# Expose port (as in docker-compose)
+EXPOSE 8000
+
+# Set environment variables (can be overridden by docker-compose)
+ENV RAILS_ENV=poc \
+    SECRET_KEY_BASE=any_random_string
+
+# Default command (override in docker-compose if needed)
+CMD ["bin/rails", "server", "-b", "0.0.0.0", "-p", "8000"]
