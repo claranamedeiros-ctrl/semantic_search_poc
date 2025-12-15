@@ -1,0 +1,354 @@
+{
+  "query": "wireless charging; wireless power receiver; magnetic shielding for wireless transfer coil; electromagnetic induction",
+  "expected_patents": [
+    "US10622842B2",
+    "US9806565B2",
+    "US10804740B2",
+    "US9843215B2",
+    "US10367370B2",
+    "US10424941B2"
+  ],
+  "results": [
+    {
+      "patent_id": "US10622842B2",
+      "title": "Wireless power receiver and control method thereof",
+      "category": "Power Systems",
+      "subcategory": "Wireless Charging",
+      "semantic_score": 52.36,
+      "softmin_score": 0.4764,
+      "matched_principles": [
+        "Wireless power reception",
+        "Shielding to prevent interference",
+        "Electromagnetic induction",
+        "Short-range communication integration"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US10424941B2",
+      "title": "Wireless power transmitting apparatus and wireless power receiving apparatus",
+      "category": "Power Systems",
+      "subcategory": "Wireless Charging",
+      "semantic_score": 51.44,
+      "softmin_score": 0.4856,
+      "matched_principles": [
+        "Wireless power transfer",
+        "Magnetic induction",
+        "Electromagnetic resonance",
+        "Magnet polarity arrangement"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US9806565B2",
+      "title": "Wireless power receiver and method of manufacturing the same",
+      "category": "Power Systems",
+      "subcategory": "Wireless Charging",
+      "semantic_score": 50.15,
+      "softmin_score": 0.4985,
+      "matched_principles": [
+        "Wireless power reception",
+        "Electromagnetic induction",
+        "Near field communication",
+        "Magnetic substrate integration"
+      ],
+      "matched_count": 5
+    },
+    {
+      "patent_id": "US10367370B2",
+      "title": "Wireless charging and communication board and wireless charging and communication device",
+      "category": "Power Systems",
+      "subcategory": "Wireless Charging",
+      "semantic_score": 48.8,
+      "softmin_score": 0.512,
+      "matched_principles": [
+        "Coil patterns for wireless charging and communication",
+        "Wireless power conversion (WPC)",
+        "Near field communication (NFC)",
+        "Soft magnetic layers",
+        "Polymeric material layers"
+      ],
+      "matched_count": 5
+    },
+    {
+      "patent_id": "US10804740B2",
+      "title": "Wireless power receiver and method of manufacturing the same",
+      "category": "Power Systems",
+      "subcategory": "Wireless Charging",
+      "semantic_score": 47.72,
+      "softmin_score": 0.5228,
+      "matched_principles": [
+        "Wireless power transmission",
+        "Electromagnetic induction",
+        "Near field communication",
+        "Magnetic substrate design",
+        "Coil patterning"
+      ],
+      "matched_count": 5
+    },
+    {
+      "patent_id": "US9843215B2",
+      "title": "Wireless charging and communication board and wireless charging and communication device",
+      "category": "Power Systems",
+      "subcategory": "Wireless Charging",
+      "semantic_score": 42.03,
+      "softmin_score": 0.5797,
+      "matched_principles": [
+        "Wireless power conversion (WPC)",
+        "Near field communication (NFC)",
+        "Soft magnetic layers",
+        "Coil patterns",
+        "Polymeric material layers"
+      ],
+      "matched_count": 5
+    },
+    {
+      "patent_id": "US8576803B2",
+      "title": "Communication system",
+      "category": "Telecommunications",
+      "subcategory": "Wireless",
+      "semantic_score": 25.88,
+      "softmin_score": 0.7412,
+      "matched_principles": [
+        "Interference avoidance",
+        "Frequency utilization",
+        "Channel estimation"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US10932207B2",
+      "title": "Terminal apparatus, base station apparatus, communication method, and integrated circuit",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 25.46,
+      "softmin_score": 0.7454,
+      "matched_principles": [
+        "Transmission power control",
+        "Physical random access channel",
+        "Random access procedure",
+        "Contention resolution"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US9806892B2",
+      "title": "Optical network unit power management in passive optical networks",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 22.23,
+      "softmin_score": 0.7777,
+      "matched_principles": [
+        "Direct state transitions based on power management rules",
+        "Power management in optical network units (ONUs)",
+        "Transitioning between low power states in passive optical networks (PONs)"
+      ],
+      "matched_count": 3
+    },
+    {
+      "patent_id": "US11134400B2",
+      "title": "User equipment, base station, and related methods",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 21.93,
+      "softmin_score": 0.7807,
+      "matched_principles": [
+        "Uplink transmission reconfiguration",
+        "MCG duplicated SRB",
+        "SCG failure detection"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US10841958B2",
+      "title": "Access node, a method for an access node, a wireless terminal and a method for a wireless terminal",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 21.76,
+      "softmin_score": 0.7824,
+      "matched_principles": [
+        "Efficient radio resource utilization",
+        "Broadcast and on-demand information delivery",
+        "System information block (SIB) management",
+        "Value tag for version control"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US8934359B2",
+      "title": "Method and passive optical network system for managing uplink burst overhead parameters",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 21.14,
+      "softmin_score": 0.7886,
+      "matched_principles": [
+        "Detecting transmission quality",
+        "Switching time determination",
+        "Managing upstream burst overhead parameters"
+      ],
+      "matched_count": 3
+    },
+    {
+      "patent_id": "US10484976B2",
+      "title": "Signaling, procedures, user equipment and base stations for uplink ultra reliable low latency communications",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 19.77,
+      "softmin_score": 0.8023,
+      "matched_principles": [
+        "Radio resource control (RRC) message configuration",
+        "Cyclic redundancy check (CRC) with radio network identifier (RNTI)",
+        "Uplink ultra-reliable low latency communications (URLLC)",
+        "Physical uplink shared channel (PUSCH) management"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US11196509B2",
+      "title": "Terminal apparatus, base station apparatus, and communication method",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 19.26,
+      "softmin_score": 0.8074,
+      "matched_principles": [
+        "HARQ-ACK transmission",
+        "Transport block decoding",
+        "CBG configuration",
+        "Code block segmentation"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US8942378B2",
+      "title": "Method and device for encrypting multicast service in passive optical network system",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 17.75,
+      "softmin_score": 0.8225,
+      "matched_principles": [
+        "Management control channel for key distribution",
+        "Encryption of multicast service data",
+        "Use of common key for encryption"
+      ],
+      "matched_count": 3
+    },
+    {
+      "patent_id": "US8117399B2",
+      "title": "Processing of coherent and incoherent accesses at a uniform cache",
+      "category": "Memory & Storage",
+      "subcategory": "Cache",
+      "semantic_score": 16.94,
+      "softmin_score": 0.8306,
+      "matched_principles": [
+        "Cache hit and miss signaling based on coherency status",
+        "Coherent and incoherent cacheline management",
+        "Reduction of snoop overhead in multi-core processors",
+        "Unified cache for storing instruction and data information"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US7502958B2",
+      "title": "System and method for providing firmware recoverable lockstep protection",
+      "category": "Processors",
+      "subcategory": "CPU",
+      "semantic_score": 16.29,
+      "softmin_score": 0.8371,
+      "matched_principles": [
+        "Use of ACPI methods for processor management",
+        "Firmware-based recovery of processor lockstep",
+        "Lockstep processing for error detection",
+        "Hot spare processor for boot recovery"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US11468002B2",
+      "title": "Computational memory with cooperation among rows of processing elements and memory thereof",
+      "category": "Processors",
+      "subcategory": "Emerging/Experimental Compute",
+      "semantic_score": 16.23,
+      "softmin_score": 0.8377,
+      "matched_principles": [
+        "processing elements array",
+        "data sharing among processing elements",
+        "cache memory",
+        "SIMD operations"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US8712242B2",
+      "title": "Ranging method and apparatus in passive optical network",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 15.88,
+      "softmin_score": 0.8412,
+      "matched_principles": [
+        "Ranging in passive optical networks",
+        "Equalization Delay (EqD) calculation",
+        "Quiet window management",
+        "Round Trip Delay (RTD) measurement"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US9363013B2",
+      "title": "Mitigating rogue optical network unit (ONU) behavior in a passive optical network (PON)",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 15.56,
+      "softmin_score": 0.8444,
+      "matched_principles": [
+        "Mitigation of rogue ONU behavior",
+        "Probabilistic splitting of ONU discovery phases",
+        "Emergency stop state for ONUs"
+      ],
+      "matched_count": 3
+    }
+  ],
+  "evaluation": [
+    {
+      "patent_id": "US10622842B2",
+      "found": true,
+      "position": 1,
+      "semantic_score": 52.36,
+      "softmin_score": 0.4764
+    },
+    {
+      "patent_id": "US9806565B2",
+      "found": true,
+      "position": 3,
+      "semantic_score": 50.15,
+      "softmin_score": 0.4985
+    },
+    {
+      "patent_id": "US10804740B2",
+      "found": true,
+      "position": 5,
+      "semantic_score": 47.72,
+      "softmin_score": 0.5228
+    },
+    {
+      "patent_id": "US9843215B2",
+      "found": true,
+      "position": 6,
+      "semantic_score": 42.03,
+      "softmin_score": 0.5797
+    },
+    {
+      "patent_id": "US10367370B2",
+      "found": true,
+      "position": 4,
+      "semantic_score": 48.8,
+      "softmin_score": 0.512
+    },
+    {
+      "patent_id": "US10424941B2",
+      "found": true,
+      "position": 2,
+      "semantic_score": 51.44,
+      "softmin_score": 0.4856
+    }
+  ]
+}

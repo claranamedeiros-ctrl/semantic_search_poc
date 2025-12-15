@@ -1,0 +1,348 @@
+{
+  "query": "optical network unit; passive optical network ONU; PON ONU management",
+  "expected_patents": [
+    "US8712242B2",
+    "US8934359B2",
+    "US8942378B2",
+    "US9363013B2",
+    "US9806892B2"
+  ],
+  "results": [
+    {
+      "patent_id": "US9806892B2",
+      "title": "Optical network unit power management in passive optical networks",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 62.99,
+      "softmin_score": 0.3701,
+      "matched_principles": [
+        "Power management in optical network units (ONUs)",
+        "Transitioning between low power states in passive optical networks (PONs)",
+        "Direct state transitions based on power management rules"
+      ],
+      "matched_count": 3
+    },
+    {
+      "patent_id": "US9363013B2",
+      "title": "Mitigating rogue optical network unit (ONU) behavior in a passive optical network (PON)",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 47.34,
+      "softmin_score": 0.5266,
+      "matched_principles": [
+        "Mitigation of rogue ONU behavior",
+        "Probabilistic splitting of ONU discovery phases",
+        "Emergency stop state for ONUs"
+      ],
+      "matched_count": 3
+    },
+    {
+      "patent_id": "US8712242B2",
+      "title": "Ranging method and apparatus in passive optical network",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 43.28,
+      "softmin_score": 0.5672,
+      "matched_principles": [
+        "Ranging in passive optical networks",
+        "Quiet window management",
+        "Round Trip Delay (RTD) measurement",
+        "Equalization Delay (EqD) calculation"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US10484976B2",
+      "title": "Signaling, procedures, user equipment and base stations for uplink ultra reliable low latency communications",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 39.11,
+      "softmin_score": 0.6089,
+      "matched_principles": [
+        "Physical uplink shared channel (PUSCH) management",
+        "Uplink ultra-reliable low latency communications (URLLC)",
+        "Radio resource control (RRC) message configuration",
+        "Cyclic redundancy check (CRC) with radio network identifier (RNTI)"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US11134400B2",
+      "title": "User equipment, base station, and related methods",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 29.61,
+      "softmin_score": 0.7039,
+      "matched_principles": [
+        "Uplink transmission reconfiguration",
+        "MCG duplicated SRB",
+        "SCG failure detection"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US10841958B2",
+      "title": "Access node, a method for an access node, a wireless terminal and a method for a wireless terminal",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 26.35,
+      "softmin_score": 0.7365,
+      "matched_principles": [
+        "System information block (SIB) management",
+        "Broadcast and on-demand information delivery",
+        "Efficient radio resource utilization",
+        "Value tag for version control"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US8934359B2",
+      "title": "Method and passive optical network system for managing uplink burst overhead parameters",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 26.2,
+      "softmin_score": 0.738,
+      "matched_principles": [
+        "Managing upstream burst overhead parameters",
+        "Detecting transmission quality",
+        "Switching time determination"
+      ],
+      "matched_count": 3
+    },
+    {
+      "patent_id": "US10484442B2",
+      "title": "Just-in-time distributed video cache",
+      "category": "Networks",
+      "subcategory": "CDN",
+      "semantic_score": 25.33,
+      "softmin_score": 0.7467,
+      "matched_principles": [
+        "Network efficiency",
+        "Distributed caching",
+        "Video optimization",
+        "Local caching"
+      ],
+      "matched_count": 5
+    },
+    {
+      "patent_id": "US10932207B2",
+      "title": "Terminal apparatus, base station apparatus, communication method, and integrated circuit",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 25.1,
+      "softmin_score": 0.749,
+      "matched_principles": [
+        "Physical random access channel",
+        "Transmission power control",
+        "Random access procedure",
+        "Contention resolution"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US9800633B2",
+      "title": "Just-in-time distributed video cache",
+      "category": "Networks",
+      "subcategory": "CDN",
+      "semantic_score": 24.15,
+      "softmin_score": 0.7585,
+      "matched_principles": [
+        "Network efficiency",
+        "Distributed caching",
+        "Video optimization",
+        "Local caching",
+        "Cache database"
+      ],
+      "matched_count": 6
+    },
+    {
+      "patent_id": "US8576803B2",
+      "title": "Communication system",
+      "category": "Telecommunications",
+      "subcategory": "Wireless",
+      "semantic_score": 23.31,
+      "softmin_score": 0.7669,
+      "matched_principles": [
+        "Frequency utilization",
+        "Channel estimation",
+        "Interference avoidance"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US6049859A",
+      "title": "Image-processing processor",
+      "category": "Processors",
+      "subcategory": "ASIC",
+      "semantic_score": 22.92,
+      "softmin_score": 0.7708,
+      "matched_principles": [
+        "Use of arithmetic logic units",
+        "Local general purpose memory",
+        "Distributed image section buffer",
+        "Integration of multiplier/adder units",
+        "Matrix arrangement of processor elements"
+      ],
+      "matched_count": 5
+    },
+    {
+      "patent_id": "US8942378B2",
+      "title": "Method and device for encrypting multicast service in passive optical network system",
+      "category": "Telecommunications",
+      "subcategory": "Optical Networks",
+      "semantic_score": 22.76,
+      "softmin_score": 0.7724,
+      "matched_principles": [
+        "Management control channel for key distribution",
+        "Encryption of multicast service data",
+        "Use of common key for encryption"
+      ],
+      "matched_count": 3
+    },
+    {
+      "patent_id": "US9436626B2",
+      "title": "Processor interrupt interface with interrupt partitioning and virtualization enhancements",
+      "category": "Processors",
+      "subcategory": "CPU",
+      "semantic_score": 22.55,
+      "softmin_score": 0.7745,
+      "matched_principles": [
+        "Priority blocking",
+        "Virtual processor routing",
+        "Interrupt management",
+        "Partitioned interrupt requests"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US11196509B2",
+      "title": "Terminal apparatus, base station apparatus, and communication method",
+      "category": "Telecommunications",
+      "subcategory": "5G/6G",
+      "semantic_score": 21.52,
+      "softmin_score": 0.7848,
+      "matched_principles": [
+        "HARQ-ACK transmission",
+        "Transport block decoding",
+        "CBG configuration",
+        "Code block segmentation"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US10367370B2",
+      "title": "Wireless charging and communication board and wireless charging and communication device",
+      "category": "Power Systems",
+      "subcategory": "Wireless Charging",
+      "semantic_score": 20.95,
+      "softmin_score": 0.7905,
+      "matched_principles": [
+        "Wireless power conversion (WPC)",
+        "Near field communication (NFC)",
+        "Polymeric material layers",
+        "Coil patterns for wireless charging and communication",
+        "Soft magnetic layers"
+      ],
+      "matched_count": 5
+    },
+    {
+      "patent_id": "US9442870B2",
+      "title": "Interrupt priority management using partition-based priority blocking processor registers",
+      "category": "Processors",
+      "subcategory": "CPU",
+      "semantic_score": 20.84,
+      "softmin_score": 0.7916,
+      "matched_principles": [
+        "Virtual processors",
+        "Interrupt management",
+        "Partition-based priority blocking",
+        "Special purpose registers",
+        "Hypervisor and guest OS integration"
+      ],
+      "matched_count": 5
+    },
+    {
+      "patent_id": "US9843215B2",
+      "title": "Wireless charging and communication board and wireless charging and communication device",
+      "category": "Power Systems",
+      "subcategory": "Wireless Charging",
+      "semantic_score": 20.62,
+      "softmin_score": 0.7938,
+      "matched_principles": [
+        "Wireless power conversion (WPC)",
+        "Near field communication (NFC)",
+        "Polymeric material layers",
+        "Soft magnetic layers",
+        "Coil patterns"
+      ],
+      "matched_count": 5
+    },
+    {
+      "patent_id": "US8117399B2",
+      "title": "Processing of coherent and incoherent accesses at a uniform cache",
+      "category": "Memory & Storage",
+      "subcategory": "Cache",
+      "semantic_score": 20.54,
+      "softmin_score": 0.7946,
+      "matched_principles": [
+        "Coherent and incoherent cacheline management",
+        "Cache hit and miss signaling based on coherency status",
+        "Reduction of snoop overhead in multi-core processors",
+        "Unified cache for storing instruction and data information"
+      ],
+      "matched_count": 4
+    },
+    {
+      "patent_id": "US7624302B2",
+      "title": "System and method for switching the role of boot processor to a spare processor responsive to detection of loss of lockstep in a boot processor",
+      "category": "Processors",
+      "subcategory": "CPU",
+      "semantic_score": 20.48,
+      "softmin_score": 0.7952,
+      "matched_principles": [
+        "System firmware control",
+        "Processor role switching",
+        "High availability in multi-processor systems",
+        "Loss of lockstep detection"
+      ],
+      "matched_count": 4
+    }
+  ],
+  "evaluation": [
+    {
+      "patent_id": "US8712242B2",
+      "found": true,
+      "position": 3,
+      "semantic_score": 43.28,
+      "softmin_score": 0.5672
+    },
+    {
+      "patent_id": "US8934359B2",
+      "found": true,
+      "position": 7,
+      "semantic_score": 26.2,
+      "softmin_score": 0.738
+    },
+    {
+      "patent_id": "US8942378B2",
+      "found": true,
+      "position": 13,
+      "semantic_score": 22.76,
+      "softmin_score": 0.7724
+    },
+    {
+      "patent_id": "US9363013B2",
+      "found": true,
+      "position": 2,
+      "semantic_score": 47.34,
+      "softmin_score": 0.5266
+    },
+    {
+      "patent_id": "US9806892B2",
+      "found": true,
+      "position": 1,
+      "semantic_score": 62.99,
+      "softmin_score": 0.3701
+    }
+  ]
+}
